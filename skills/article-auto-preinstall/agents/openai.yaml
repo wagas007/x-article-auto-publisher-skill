@@ -1,0 +1,3 @@
+interface:
+  display_name: "文章自動發布前置安裝"
+  short_description: "安裝並修復文章自動化所需的本機依賴與 Playwright 環境"
